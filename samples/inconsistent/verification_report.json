@@ -1,0 +1,409 @@
+{
+  "transaction_id": 2,
+  "reference": "inconsistent",
+  "generated_at": "2026-12-24T10:12:21.537670",
+  "summary": {
+    "overall": "DISCREPANCY",
+    "checks": {
+      "currency": "DISCREPANCY",
+      "amount": "REQUIRES_REVIEW",
+      "quantity": "MATCH",
+      "shipment_date": "DISCREPANCY",
+      "goods": "DISCREPANCY",
+      "party": "MATCH",
+      "weight": "DISCREPANCY"
+    },
+    "counts": {
+      "NOT_APPLICABLE": 1,
+      "MATCH": 8,
+      "INSUFFICIENT_INFORMATION": 0,
+      "REQUIRES_REVIEW": 1,
+      "DISCREPANCY": 4
+    }
+  },
+  "warnings": [],
+  "results": [
+    {
+      "check": "currency",
+      "field": "currency",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.currency": "GBP",
+        "letter_of_credit.currency": "AED"
+      },
+      "status": "DISCREPANCY",
+      "explanation": "Invoice currency GBP; credit currency AED.",
+      "evidence": {
+        "commercial_invoice.currency": {
+          "source_text": "Total Amount: GBP 79,803.30",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "letter_of_credit.currency": {
+          "source_text": "LC Amount: AED 79,803.30",
+          "confidence": 0.955,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "amount",
+      "field": "amount",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.total_amount": 79803.3,
+        "letter_of_credit.lc_amount": 79803.3
+      },
+      "status": "REQUIRES_REVIEW",
+      "explanation": "Amounts cannot be compared because the currencies differ or are unknown.",
+      "evidence": {
+        "commercial_invoice.total_amount": {
+          "source_text": "Total Amount: GBP 79,803.30",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "letter_of_credit.lc_amount": {
+          "source_text": "LC Amount: AED 79,803.30",
+          "confidence": 0.955,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "quantity",
+      "field": "quantity",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.quantity": 93,
+        "commercial_invoice.unit": "MT",
+        "packing_list.quantity": 93,
+        "packing_list.unit": "MT"
+      },
+      "status": "MATCH",
+      "explanation": "Invoice 93 MT; packing list 93 MT.",
+      "evidence": {
+        "commercial_invoice.quantity": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.947,
+          "document_id": "5"
+        },
+        "commercial_invoice.unit": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.947,
+          "document_id": "5"
+        },
+        "packing_list.quantity": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.923,
+          "document_id": "8"
+        },
+        "packing_list.unit": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.923,
+          "document_id": "8"
+        }
+      }
+    },
+    {
+      "check": "quantity",
+      "field": "permitted quantity",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.quantity": 93,
+        "commercial_invoice.unit": "MT",
+        "letter_of_credit.permitted_quantity": 93,
+        "letter_of_credit.unit": "MT"
+      },
+      "status": "MATCH",
+      "explanation": "Invoice 93 MT; credit permits up to 93 MT.",
+      "evidence": {
+        "commercial_invoice.quantity": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.947,
+          "document_id": "5"
+        },
+        "commercial_invoice.unit": {
+          "source_text": "Quantity: 93 MT",
+          "confidence": 0.947,
+          "document_id": "5"
+        },
+        "letter_of_credit.permitted_quantity": {
+          "source_text": "Permitted Quantity: 93 MT",
+          "confidence": 0.955,
+          "document_id": "6"
+        },
+        "letter_of_credit.unit": {
+          "source_text": "Permitted Quantity: 93 MT",
+          "confidence": 0.955,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "shipment_date",
+      "field": "shipment date",
+      "documents": [
+        "bill_of_lading",
+        "letter_of_credit"
+      ],
+      "values": {
+        "bill_of_lading.on_board_date": "2026-10-05",
+        "letter_of_credit.latest_shipment_date": "2026-09-24"
+      },
+      "status": "DISCREPANCY",
+      "explanation": "Shipped on 2026-10-05; latest permitted 2026-09-24.",
+      "evidence": {
+        "bill_of_lading.on_board_date": {
+          "source_text": "Shipped on Board Date: 05 Oct 2026",
+          "confidence": 0.959,
+          "document_id": "7"
+        },
+        "letter_of_credit.latest_shipment_date": {
+          "source_text": "Latest Shipment Date: 24 Sep 2026",
+          "confidence": 0.96,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "goods",
+      "field": "goods description",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.goods_description": "Centrifugal Water Pumps Type CP-75",
+        "letter_of_credit.goods_description": "Basmati Rice Crop 2026"
+      },
+      "status": "DISCREPANCY",
+      "explanation": "Model/grade identifiers differ: ['cp-75'] vs ['2026'].",
+      "evidence": {
+        "commercial_invoice.goods_description": {
+          "source_text": "Description of Goods: Centrifugal Water Pumps Type CP-75",
+          "confidence": 0.944,
+          "document_id": "5"
+        },
+        "letter_of_credit.goods_description": {
+          "source_text": "Description of Goods: Basmati Rice Crop 2026",
+          "confidence": 0.96,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "exporter",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.exporter": "Deccan Pumps Private Limited",
+        "letter_of_credit.beneficiary": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "letter_of_credit.beneficiary": {
+          "source_text": "Beneficiary: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "importer",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.importer": "Falcon General Trading LLC",
+        "letter_of_credit.applicant": "Falcon General Trading LLC"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.importer": {
+          "source_text": "Importer: Falcon General Trading LLC",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "letter_of_credit.applicant": {
+          "source_text": "Applicant: Falcon General Trading LLC",
+          "confidence": 0.958,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "exporter",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.exporter": "Deccan Pumps Private Limited",
+        "packing_list.exporter": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "packing_list.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.958,
+          "document_id": "8"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "importer",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.importer": "Falcon General Trading LLC",
+        "packing_list.importer": "Falcon General Trading LLC"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.importer": {
+          "source_text": "Importer: Falcon General Trading LLC",
+          "confidence": 0.96,
+          "document_id": "5"
+        },
+        "packing_list.importer": {
+          "source_text": "Importer: Falcon General Trading LLC",
+          "confidence": 0.96,
+          "document_id": "8"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "shipper",
+      "documents": [
+        "bill_of_lading",
+        "letter_of_credit"
+      ],
+      "values": {
+        "bill_of_lading.shipper": "Deccan Pumps Private Limited",
+        "letter_of_credit.beneficiary": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "bill_of_lading.shipper": {
+          "source_text": "Shipper: Deccan Pumps Private Limited",
+          "confidence": 0.954,
+          "document_id": "7"
+        },
+        "letter_of_credit.beneficiary": {
+          "source_text": "Beneficiary: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "6"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "consignee",
+      "documents": [
+        "bill_of_lading"
+      ],
+      "values": {
+        "bill_of_lading.consignee": "To Order of Issuing Bank"
+      },
+      "status": "NOT_APPLICABLE",
+      "explanation": "Consignment is 'to order', so no importer comparison applies.",
+      "evidence": {
+        "bill_of_lading.consignee": {
+          "source_text": "Consignee: To Order of Issuing Bank",
+          "confidence": 0.952,
+          "document_id": "7"
+        }
+      }
+    },
+    {
+      "check": "weight",
+      "field": "gross_weight",
+      "documents": [
+        "bill_of_lading",
+        "packing_list"
+      ],
+      "values": {
+        "bill_of_lading.gross_weight": 8213.9,
+        "packing_list.gross_weight": 6542.2
+      },
+      "status": "DISCREPANCY",
+      "explanation": "Bill of lading 8,213.9 KG; packing list 6,542.2 KG.",
+      "evidence": {
+        "bill_of_lading.gross_weight": {
+          "source_text": "Gross Weight: 8,213.9 KG",
+          "confidence": 0.96,
+          "document_id": "7"
+        },
+        "packing_list.gross_weight": {
+          "source_text": "Gross Weight: 6,542.2 KG",
+          "confidence": 0.955,
+          "document_id": "8"
+        }
+      }
+    },
+    {
+      "check": "weight",
+      "field": "net_weight",
+      "documents": [
+        "bill_of_lading",
+        "packing_list"
+      ],
+      "values": {
+        "bill_of_lading.net_weight": 5969,
+        "packing_list.net_weight": 5969
+      },
+      "status": "MATCH",
+      "explanation": "Bill of lading 5,969.0 KG; packing list 5,969.0 KG.",
+      "evidence": {
+        "bill_of_lading.net_weight": {
+          "source_text": "Net Weight: 5,969.0 KG",
+          "confidence": 0.96,
+          "document_id": "7"
+        },
+        "packing_list.net_weight": {
+          "source_text": "Net Weight: 5,969.0 KG",
+          "confidence": 0.96,
+          "document_id": "8"
+        }
+      }
+    }
+  ],
+  "disclaimer": "Simplified consistency checks for a portfolio project; not UCP 600 compliance."
+}

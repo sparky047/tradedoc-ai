@@ -1,0 +1,62 @@
+{
+  "transaction_id": "TXN-0502",
+  "documents": {
+    "commercial_invoice": {
+      "invoice_number": "INV-88834",
+      "exporter": "Deccan Pumps Private Limited",
+      "importer": "Falcon General Trading LLC",
+      "invoice_date": "2026-09-12",
+      "goods_description": "Centrifugal Water Pumps Type CP-75",
+      "quantity": 93,
+      "unit": "MT",
+      "unit_price": 858.1,
+      "total_amount": 79803.3,
+      "currency": "GBP",
+      "country_of_origin": "India"
+    },
+    "letter_of_credit": {
+      "lc_number": "LC-793445",
+      "applicant": "Falcon General Trading LLC",
+      "beneficiary": "Deccan Pumps Private Limited",
+      "lc_amount": 79803.3,
+      "currency": "AED",
+      "goods_description": "Basmati Rice Crop 2026",
+      "permitted_quantity": 93,
+      "unit": "MT",
+      "latest_shipment_date": "2026-09-24",
+      "expiry_date": "2026-10-15",
+      "tolerance_percent": 0
+    },
+    "bill_of_lading": {
+      "bl_number": "BL-754555",
+      "shipper": "Deccan Pumps Private Limited",
+      "consignee": "To Order of Issuing Bank",
+      "notify_party": "Falcon General Trading LLC",
+      "vessel_name": "MV Silver Tern",
+      "port_of_loading": "Tuticorin",
+      "port_of_discharge": "Rotterdam",
+      "goods_description": "Basmati Rice Crop 2026",
+      "gross_weight": 8213.9,
+      "net_weight": 5969.0,
+      "on_board_date": "2026-10-05"
+    },
+    "packing_list": {
+      "packing_list_number": "PL-37558",
+      "exporter": "Deccan Pumps Private Limited",
+      "importer": "Falcon General Trading LLC",
+      "goods_description": "Basmati Rice Crop 2026",
+      "package_count": 25,
+      "quantity": 93,
+      "unit": "MT",
+      "gross_weight": 6542.2,
+      "net_weight": 5969.0,
+      "dimensions": "42 x 34 x 52 CM"
+    }
+  },
+  "discrepancies": [
+    "currency",
+    "goods",
+    "shipment_date",
+    "weight"
+  ]
+}

@@ -1,0 +1,6 @@
+data
+storage
+models/pretrained
+.venv
+.git
+**/__pycache__

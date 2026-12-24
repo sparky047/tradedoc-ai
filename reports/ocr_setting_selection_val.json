@@ -1,0 +1,17 @@
+{
+  "basic/psm3": 0.8016,
+  "basic/psm4": 0.7917,
+  "basic/psm6": 0.5992,
+  "median/psm3": 0.875,
+  "median/psm4": 0.873,
+  "median/psm6": 0.875,
+  "standard/psm3": 0.9504,
+  "standard/psm4": 0.9544,
+  "standard/psm6": 0.9504,
+  "otsu/psm3": 0.8075,
+  "otsu/psm4": 0.8135,
+  "otsu/psm6": 0.8016,
+  "adaptive/psm3": 0.8353,
+  "adaptive/psm4": 0.7897,
+  "adaptive/psm6": 0.756
+}

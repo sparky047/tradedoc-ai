@@ -1,0 +1,1641 @@
+{
+  "ocr": {
+    "test_seen": {
+      "clean_no_preprocessing": {
+        "cer": 0.0002390628735357399,
+        "wer": 0.0019299696719051558,
+        "seconds_per_page": 0.4956808388233185
+      },
+      "degraded_no_preprocessing": {
+        "cer": 0.6515260180094031,
+        "wer": 0.6735594154948994,
+        "seconds_per_page": 0.659943721124104
+      },
+      "degraded_preprocessed": {
+        "cer": 0.031715674555741494,
+        "wer": 0.045492142266335814,
+        "seconds_per_page": 4.247336898531232
+      }
+    },
+    "test_unseen": {
+      "clean_no_preprocessing": {
+        "cer": 0.003241115869892349,
+        "wer": 0.0037017451084082496,
+        "seconds_per_page": 0.5387158819607326
+      },
+      "degraded_no_preprocessing": {
+        "cer": 0.9237180229193194,
+        "wer": 0.9328397673188789,
+        "seconds_per_page": 0.6472703218460083
+      },
+      "degraded_preprocessed": {
+        "cer": 0.024655631438823936,
+        "wer": 0.03569539925965098,
+        "seconds_per_page": 3.8477746163095747
+      }
+    }
+  },
+  "extraction": {
+    "test_seen": {
+      "clean_no_preprocessing": {
+        "precision": 0.9937,
+        "recall": 0.7939,
+        "f1": 0.8826,
+        "documents": 56,
+        "absent_fields": 10,
+        "absent_correctly_left_empty": 10,
+        "missing_flag_precision": 0.0775,
+        "normalisation_failures": 0,
+        "per_field": {
+          "invoice_number": {
+            "precision": 1.0,
+            "recall": 0.6429,
+            "f1": 0.7826
+          },
+          "invoice_date": {
+            "precision": 1.0,
+            "recall": 0.6429,
+            "f1": 0.7826
+          },
+          "exporter": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231
+          },
+          "importer": {
+            "precision": 1.0,
+            "recall": 0.9643,
+            "f1": 0.9818
+          },
+          "goods_description": {
+            "precision": 0.9565,
+            "recall": 0.7857,
+            "f1": 0.8627
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "unit_price": {
+            "precision": 1.0,
+            "recall": 0.6429,
+            "f1": 0.7826
+          },
+          "total_amount": {
+            "precision": 1.0,
+            "recall": 0.6429,
+            "f1": 0.7826
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 0.7143,
+            "f1": 0.8333
+          },
+          "country_of_origin": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "lc_number": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "applicant": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "beneficiary": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "permitted_quantity": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "latest_shipment_date": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "expiry_date": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "tolerance_percent": {
+            "precision": 1.0,
+            "recall": 0.7857,
+            "f1": 0.88
+          },
+          "bl_number": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "shipper": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "consignee": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "notify_party": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "vessel_name": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "port_of_loading": {
+            "precision": 0.8571,
+            "recall": 0.4286,
+            "f1": 0.5714
+          },
+          "port_of_discharge": {
+            "precision": 1.0,
+            "recall": 0.6429,
+            "f1": 0.7826
+          },
+          "gross_weight": {
+            "precision": 1.0,
+            "recall": 0.8929,
+            "f1": 0.9434
+          },
+          "net_weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "on_board_date": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "packing_list_number": {
+            "precision": 1.0,
+            "recall": 0.7143,
+            "f1": 0.8333
+          },
+          "package_count": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "dimensions": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889
+          }
+        }
+      },
+      "degraded_no_preprocessing": {
+        "precision": 0.9083,
+        "recall": 0.3345,
+        "f1": 0.4889,
+        "documents": 56,
+        "absent_fields": 10,
+        "absent_correctly_left_empty": 10,
+        "missing_flag_precision": 0.026,
+        "normalisation_failures": 6,
+        "per_field": {
+          "invoice_number": {
+            "precision": 1.0,
+            "recall": 0.5714,
+            "f1": 0.7273
+          },
+          "invoice_date": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "exporter": {
+            "precision": 0.9167,
+            "recall": 0.3929,
+            "f1": 0.55
+          },
+          "importer": {
+            "precision": 0.9167,
+            "recall": 0.3929,
+            "f1": 0.55
+          },
+          "goods_description": {
+            "precision": 0.8333,
+            "recall": 0.2679,
+            "f1": 0.4054
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 0.3929,
+            "f1": 0.5641
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 0.4048,
+            "f1": 0.5763
+          },
+          "unit_price": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667
+          },
+          "total_amount": {
+            "precision": 0.8333,
+            "recall": 0.3571,
+            "f1": 0.5
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 0.3929,
+            "f1": 0.5641
+          },
+          "country_of_origin": {
+            "precision": 0.875,
+            "recall": 0.5,
+            "f1": 0.6364
+          },
+          "lc_number": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "applicant": {
+            "precision": 0.8,
+            "recall": 0.2857,
+            "f1": 0.4211
+          },
+          "beneficiary": {
+            "precision": 0.6667,
+            "recall": 0.2857,
+            "f1": 0.4
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 0.2857,
+            "f1": 0.4444
+          },
+          "permitted_quantity": {
+            "precision": 1.0,
+            "recall": 0.4286,
+            "f1": 0.6
+          },
+          "latest_shipment_date": {
+            "precision": 1.0,
+            "recall": 0.2857,
+            "f1": 0.4444
+          },
+          "expiry_date": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "tolerance_percent": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "bl_number": {
+            "precision": 0.8,
+            "recall": 0.2857,
+            "f1": 0.4211
+          },
+          "shipper": {
+            "precision": 0.2,
+            "recall": 0.0714,
+            "f1": 0.1053
+          },
+          "consignee": {
+            "precision": 1.0,
+            "recall": 0.2143,
+            "f1": 0.3529
+          },
+          "notify_party": {
+            "precision": 0.6667,
+            "recall": 0.1429,
+            "f1": 0.2353
+          },
+          "vessel_name": {
+            "precision": 0.4,
+            "recall": 0.1429,
+            "f1": 0.2105
+          },
+          "port_of_loading": {
+            "precision": 1.0,
+            "recall": 0.2143,
+            "f1": 0.3529
+          },
+          "port_of_discharge": {
+            "precision": 1.0,
+            "recall": 0.2143,
+            "f1": 0.3529
+          },
+          "gross_weight": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "net_weight": {
+            "precision": 1.0,
+            "recall": 0.3636,
+            "f1": 0.5333
+          },
+          "on_board_date": {
+            "precision": 1.0,
+            "recall": 0.1429,
+            "f1": 0.25
+          },
+          "packing_list_number": {
+            "precision": 1.0,
+            "recall": 0.4286,
+            "f1": 0.6
+          },
+          "package_count": {
+            "precision": 1.0,
+            "recall": 0.3571,
+            "f1": 0.5263
+          },
+          "dimensions": {
+            "precision": 0.8,
+            "recall": 0.4,
+            "f1": 0.5333
+          }
+        }
+      },
+      "degraded_preprocessed": {
+        "precision": 0.9845,
+        "recall": 0.9662,
+        "f1": 0.9753,
+        "documents": 56,
+        "absent_fields": 10,
+        "absent_correctly_left_empty": 10,
+        "missing_flag_precision": 0.4762,
+        "normalisation_failures": 3,
+        "per_field": {
+          "invoice_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invoice_date": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "exporter": {
+            "precision": 0.9643,
+            "recall": 0.9643,
+            "f1": 0.9643
+          },
+          "importer": {
+            "precision": 1.0,
+            "recall": 0.9643,
+            "f1": 0.9818
+          },
+          "goods_description": {
+            "precision": 0.9273,
+            "recall": 0.9107,
+            "f1": 0.9189
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unit_price": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total_amount": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "country_of_origin": {
+            "precision": 0.9286,
+            "recall": 0.9286,
+            "f1": 0.9286
+          },
+          "lc_number": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "applicant": {
+            "precision": 0.9286,
+            "recall": 0.9286,
+            "f1": 0.9286
+          },
+          "beneficiary": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "permitted_quantity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "latest_shipment_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "expiry_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tolerance_percent": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "bl_number": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231
+          },
+          "shipper": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "consignee": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "notify_party": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "vessel_name": {
+            "precision": 0.9286,
+            "recall": 0.9286,
+            "f1": 0.9286
+          },
+          "port_of_loading": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "port_of_discharge": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gross_weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "net_weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "on_board_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "packing_list_number": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "package_count": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "dimensions": {
+            "precision": 0.9,
+            "recall": 0.9,
+            "f1": 0.9
+          }
+        }
+      }
+    },
+    "test_unseen": {
+      "clean_no_preprocessing": {
+        "precision": 1.0,
+        "recall": 0.9762,
+        "f1": 0.988,
+        "documents": 56,
+        "absent_fields": 14,
+        "absent_correctly_left_empty": 14,
+        "missing_flag_precision": 0.5,
+        "normalisation_failures": 0,
+        "per_field": {
+          "invoice_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invoice_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "exporter": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "importer": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "goods_description": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "unit_price": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total_amount": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "country_of_origin": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "lc_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "applicant": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "beneficiary": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "permitted_quantity": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "latest_shipment_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "expiry_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tolerance_percent": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "bl_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "shipper": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "consignee": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "notify_party": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "vessel_name": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "port_of_loading": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "port_of_discharge": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gross_weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "net_weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "on_board_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "packing_list_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "package_count": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "dimensions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "degraded_no_preprocessing": {
+        "precision": 1.0,
+        "recall": 0.0068,
+        "f1": 0.0135,
+        "documents": 56,
+        "absent_fields": 14,
+        "absent_correctly_left_empty": 14,
+        "missing_flag_precision": 0.0234,
+        "normalisation_failures": 0,
+        "per_field": {
+          "invoice_number": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_date": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "exporter": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "importer": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "goods_description": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 0.0357,
+            "f1": 0.069
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 0.0238,
+            "f1": 0.0465
+          },
+          "unit_price": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "total_amount": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 0.0357,
+            "f1": 0.069
+          },
+          "country_of_origin": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "lc_number": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "applicant": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "beneficiary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 0.0714,
+            "f1": 0.1333
+          },
+          "permitted_quantity": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "latest_shipment_date": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "expiry_date": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "tolerance_percent": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "bl_number": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "shipper": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "consignee": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "notify_party": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "vessel_name": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "port_of_loading": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "port_of_discharge": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "gross_weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "net_weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "on_board_date": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "packing_list_number": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "package_count": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "dimensions": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "degraded_preprocessed": {
+        "precision": 0.9909,
+        "recall": 0.9269,
+        "f1": 0.9578,
+        "documents": 56,
+        "absent_fields": 14,
+        "absent_correctly_left_empty": 14,
+        "missing_flag_precision": 0.2692,
+        "normalisation_failures": 3,
+        "per_field": {
+          "invoice_number": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "invoice_date": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "exporter": {
+            "precision": 0.9565,
+            "recall": 0.7857,
+            "f1": 0.8627
+          },
+          "importer": {
+            "precision": 0.8519,
+            "recall": 0.8214,
+            "f1": 0.8364
+          },
+          "goods_description": {
+            "precision": 1.0,
+            "recall": 0.8929,
+            "f1": 0.9434
+          },
+          "quantity": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "unit": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "unit_price": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "total_amount": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "currency": {
+            "precision": 1.0,
+            "recall": 0.9643,
+            "f1": 0.9818
+          },
+          "country_of_origin": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "lc_number": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "applicant": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "beneficiary": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "lc_amount": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "permitted_quantity": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "latest_shipment_date": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "expiry_date": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "tolerance_percent": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "bl_number": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "shipper": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231
+          },
+          "consignee": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "notify_party": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "vessel_name": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "port_of_loading": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "port_of_discharge": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "gross_weight": {
+            "precision": 1.0,
+            "recall": 0.9643,
+            "f1": 0.9818
+          },
+          "net_weight": {
+            "precision": 1.0,
+            "recall": 0.8636,
+            "f1": 0.9268
+          },
+          "on_board_date": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "packing_list_number": {
+            "precision": 1.0,
+            "recall": 0.8571,
+            "f1": 0.9231
+          },
+          "package_count": {
+            "precision": 1.0,
+            "recall": 0.9286,
+            "f1": 0.963
+          },
+          "dimensions": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      }
+    }
+  },
+  "verification": {
+    "test_seen": {
+      "A_perfect_fields": {
+        "transactions": 14,
+        "overall": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "tn": 78,
+          "injected_not_passed": 20,
+          "clean_sent_to_review": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "per_check": {
+          "currency": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "amount": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 1,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "quantity": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "shipment_date": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "goods": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "tn": 9,
+            "injected_not_passed": 5,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "party": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 0,
+            "tn": 11,
+            "injected_not_passed": 3,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "weight": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 12,
+            "injected_not_passed": 2,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          }
+        }
+      },
+      "B_pipeline_fields": {
+        "transactions": 14,
+        "overall": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 13,
+          "tn": 78,
+          "injected_not_passed": 20,
+          "clean_sent_to_review": 3,
+          "precision": 1.0,
+          "recall": 0.35,
+          "f1": 0.5185185185185185,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.65
+        },
+        "per_check": {
+          "currency": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 0,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          },
+          "amount": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          },
+          "quantity": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.5
+          },
+          "shipment_date": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 2,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.5
+          },
+          "goods": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 4,
+            "tn": 9,
+            "injected_not_passed": 5,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1": 0.3333333333333333,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.8
+          },
+          "party": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "tn": 11,
+            "injected_not_passed": 3,
+            "clean_sent_to_review": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.6666666666666666
+          },
+          "weight": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "tn": 12,
+            "injected_not_passed": 2,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.5
+          }
+        }
+      }
+    },
+    "test_unseen": {
+      "A_perfect_fields": {
+        "transactions": 14,
+        "overall": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "tn": 86,
+          "injected_not_passed": 12,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "per_check": {
+          "currency": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "amount": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 0,
+            "tn": 9,
+            "injected_not_passed": 5,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "quantity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "shipment_date": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 0,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "goods": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "party": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "tn": 12,
+            "injected_not_passed": 2,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          },
+          "weight": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0
+          }
+        }
+      },
+      "B_pipeline_fields": {
+        "transactions": 14,
+        "overall": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 86,
+          "injected_not_passed": 12,
+          "clean_sent_to_review": 17,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 1.0
+        },
+        "per_check": {
+          "currency": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 1,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "amount": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 5,
+            "tn": 9,
+            "injected_not_passed": 5,
+            "clean_sent_to_review": 1,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          },
+          "quantity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 3,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "shipment_date": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "tn": 14,
+            "injected_not_passed": 0,
+            "clean_sent_to_review": 1,
+            "precision": null,
+            "recall": null,
+            "f1": null,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": null
+          },
+          "goods": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 13,
+            "injected_not_passed": 1,
+            "clean_sent_to_review": 3,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          },
+          "party": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "tn": 12,
+            "injected_not_passed": 2,
+            "clean_sent_to_review": 6,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          },
+          "weight": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 4,
+            "tn": 10,
+            "injected_not_passed": 4,
+            "clean_sent_to_review": 2,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 1.0
+          }
+        }
+      }
+    },
+    "A_logic_stress_1000": {
+      "transactions": 1000,
+      "overall": {
+        "tp": 1161,
+        "fp": 0,
+        "fn": 20,
+        "tn": 5819,
+        "injected_not_passed": 1181,
+        "clean_sent_to_review": 140,
+        "precision": 1.0,
+        "recall": 0.983065198983912,
+        "f1": 0.9914602903501281,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.01693480101608806
+      },
+      "per_check": {
+        "currency": {
+          "tp": 160,
+          "fp": 0,
+          "fn": 0,
+          "tn": 840,
+          "injected_not_passed": 160,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "amount": {
+          "tp": 163,
+          "fp": 0,
+          "fn": 20,
+          "tn": 817,
+          "injected_not_passed": 183,
+          "clean_sent_to_review": 140,
+          "precision": 1.0,
+          "recall": 0.8907103825136612,
+          "f1": 0.9421965317919075,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.1092896174863388
+        },
+        "quantity": {
+          "tp": 180,
+          "fp": 0,
+          "fn": 0,
+          "tn": 820,
+          "injected_not_passed": 180,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "shipment_date": {
+          "tp": 157,
+          "fp": 0,
+          "fn": 0,
+          "tn": 843,
+          "injected_not_passed": 157,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "goods": {
+          "tp": 186,
+          "fp": 0,
+          "fn": 0,
+          "tn": 814,
+          "injected_not_passed": 186,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "party": {
+          "tp": 164,
+          "fp": 0,
+          "fn": 0,
+          "tn": 836,
+          "injected_not_passed": 164,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        },
+        "weight": {
+          "tp": 151,
+          "fp": 0,
+          "fn": 0,
+          "tn": 849,
+          "injected_not_passed": 151,
+          "clean_sent_to_review": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.0
+        }
+      }
+    }
+  },
+  "pipeline_category": {
+    "test_seen": {
+      "model_accuracy": 0.9821428571428571,
+      "with_title_rule_accuracy": 1.0,
+      "sent_to_review": 17,
+      "documents": 56
+    },
+    "test_unseen": {
+      "model_accuracy": 0.4642857142857143,
+      "with_title_rule_accuracy": 1.0,
+      "sent_to_review": 35,
+      "documents": 56
+    }
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "transaction_id": 1,
+  "reference": "consistent",
+  "generated_at": "2026-12-24T10:12:13.298383",
+  "summary": {
+    "overall": "MATCH",
+    "checks": {
+      "currency": "MATCH",
+      "amount": "MATCH",
+      "quantity": "MATCH",
+      "shipment_date": "MATCH",
+      "goods": "MATCH",
+      "party": "MATCH",
+      "weight": "MATCH"
+    },
+    "counts": {
+      "NOT_APPLICABLE": 0,
+      "MATCH": 13,
+      "INSUFFICIENT_INFORMATION": 0,
+      "REQUIRES_REVIEW": 0,
+      "DISCREPANCY": 0
+    }
+  },
+  "warnings": [],
+  "results": [
+    {
+      "check": "currency",
+      "field": "currency",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.currency": "INR",
+        "letter_of_credit.currency": "INR"
+      },
+      "status": "MATCH",
+      "explanation": "Invoice currency INR; credit currency INR.",
+      "evidence": {
+        "commercial_invoice.currency": {
+          "source_text": "Total Amount: INR 8,316.00",
+          "confidence": 0.95,
+          "document_id": "1"
+        },
+        "letter_of_credit.currency": {
+          "source_text": "LC Amount: INR 8,316.00",
+          "confidence": 0.953,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "amount",
+      "field": "amount",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.total_amount": 8316,
+        "letter_of_credit.lc_amount": 8316
+      },
+      "status": "MATCH",
+      "explanation": "Invoice 8,316.00 is within credit 8,316.00.",
+      "evidence": {
+        "commercial_invoice.total_amount": {
+          "source_text": "Total Amount: INR 8,316.00",
+          "confidence": 0.95,
+          "document_id": "1"
+        },
+        "letter_of_credit.lc_amount": {
+          "source_text": "LC Amount: INR 8,316.00",
+          "confidence": 0.953,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "quantity",
+      "field": "quantity",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.quantity": 2800,
+        "commercial_invoice.unit": "KG",
+        "packing_list.quantity": 2800,
+        "packing_list.unit": "KG"
+      },
+      "status": "MATCH",
+      "explanation": "Invoice 2800 KG; packing list 2800 KG.",
+      "evidence": {
+        "commercial_invoice.quantity": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "commercial_invoice.unit": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "packing_list.quantity": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.957,
+          "document_id": "4"
+        },
+        "packing_list.unit": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.957,
+          "document_id": "4"
+        }
+      }
+    },
+    {
+      "check": "quantity",
+      "field": "permitted quantity",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.quantity": 2800,
+        "commercial_invoice.unit": "KG",
+        "letter_of_credit.permitted_quantity": 2800,
+        "letter_of_credit.unit": "KG"
+      },
+      "status": "MATCH",
+      "explanation": "Invoice 2800 KG; credit permits up to 2940 KG.",
+      "evidence": {
+        "commercial_invoice.quantity": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "commercial_invoice.unit": {
+          "source_text": "Quantity: 2,800 KG",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "letter_of_credit.permitted_quantity": {
+          "source_text": "Permitted Quantity: 2,800 KG",
+          "confidence": 0.95,
+          "document_id": "2"
+        },
+        "letter_of_credit.unit": {
+          "source_text": "Permitted Quantity: 2,800 KG",
+          "confidence": 0.95,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "shipment_date",
+      "field": "shipment date",
+      "documents": [
+        "bill_of_lading",
+        "letter_of_credit"
+      ],
+      "values": {
+        "bill_of_lading.on_board_date": "2026-09-10",
+        "letter_of_credit.latest_shipment_date": "2026-09-17"
+      },
+      "status": "MATCH",
+      "explanation": "Shipped on 2026-09-10; latest permitted 2026-09-17.",
+      "evidence": {
+        "bill_of_lading.on_board_date": {
+          "source_text": "Shipped on Board Date: 10 Sep 2026",
+          "confidence": 0.957,
+          "document_id": "3"
+        },
+        "letter_of_credit.latest_shipment_date": {
+          "source_text": "Latest Shipment Date: 17 Sep 2026",
+          "confidence": 0.96,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "goods",
+      "field": "goods description",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.goods_description": "Turmeric Powder Lot TP-5",
+        "letter_of_credit.goods_description": "Turmeric Powder Lot TP-5"
+      },
+      "status": "MATCH",
+      "explanation": "Descriptions are identical after normalisation.",
+      "evidence": {
+        "commercial_invoice.goods_description": {
+          "source_text": "Description of Goods: Turmeric Powder Lot TP-5",
+          "confidence": 0.949,
+          "document_id": "1"
+        },
+        "letter_of_credit.goods_description": {
+          "source_text": "Description of Goods: Turmeric Powder Lot TP-5",
+          "confidence": 0.947,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "exporter",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.exporter": "Deccan Pumps Private Limited",
+        "letter_of_credit.beneficiary": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "letter_of_credit.beneficiary": {
+          "source_text": "Beneficiary: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "importer",
+      "documents": [
+        "commercial_invoice",
+        "letter_of_credit"
+      ],
+      "values": {
+        "commercial_invoice.importer": "Harbor Gate Industries Inc",
+        "letter_of_credit.applicant": "Harbor Gate Industries Inc"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.importer": {
+          "source_text": "Importer: Harbor Gate Industries Inc",
+          "confidence": 0.958,
+          "document_id": "1"
+        },
+        "letter_of_credit.applicant": {
+          "source_text": "Applicant: Harbor Gate Industries Inc",
+          "confidence": 0.958,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "exporter",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.exporter": "Deccan Pumps Private Limited",
+        "packing_list.exporter": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "1"
+        },
+        "packing_list.exporter": {
+          "source_text": "Exporter: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "4"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "importer",
+      "documents": [
+        "commercial_invoice",
+        "packing_list"
+      ],
+      "values": {
+        "commercial_invoice.importer": "Harbor Gate Industries Inc",
+        "packing_list.importer": "Harbor Gate Industries Inc"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "commercial_invoice.importer": {
+          "source_text": "Importer: Harbor Gate Industries Inc",
+          "confidence": 0.958,
+          "document_id": "1"
+        },
+        "packing_list.importer": {
+          "source_text": "Importer: Harbor Gate Industries Inc",
+          "confidence": 0.96,
+          "document_id": "4"
+        }
+      }
+    },
+    {
+      "check": "party",
+      "field": "shipper",
+      "documents": [
+        "bill_of_lading",
+        "letter_of_credit"
+      ],
+      "values": {
+        "bill_of_lading.shipper": "Deccan Pumps Private Limited",
+        "letter_of_credit.beneficiary": "Deccan Pumps Private Limited"
+      },
+      "status": "MATCH",
+      "explanation": "Names are the same after normalising legal-form spellings.",
+      "evidence": {
+        "bill_of_lading.shipper": {
+          "source_text": "Shipper: Deccan Pumps Private Limited",
+          "confidence": 0.954,
+          "document_id": "3"
+        },
+        "letter_of_credit.beneficiary": {
+          "source_text": "Beneficiary: Deccan Pumps Private Limited",
+          "confidence": 0.96,
+          "document_id": "2"
+        }
+      }
+    },
+    {
+      "check": "weight",
+      "field": "gross_weight",
+      "documents": [
+        "bill_of_lading",
+        "packing_list"
+      ],
+      "values": {
+        "bill_of_lading.gross_weight": 1404.4,
+        "packing_list.gross_weight": 1404.4
+      },
+      "status": "MATCH",
+      "explanation": "Bill of lading 1,404.4 KG; packing list 1,404.4 KG.",
+      "evidence": {
+        "bill_of_lading.gross_weight": {
+          "source_text": "Gross Weight: 1,404.4 KG",
+          "confidence": 0.945,
+          "document_id": "3"
+        },
+        "packing_list.gross_weight": {
+          "source_text": "Gross Weight: 1,404.4 KG",
+          "confidence": 0.95,
+          "document_id": "4"
+        }
+      }
+    },
+    {
+      "check": "weight",
+      "field": "net_weight",
+      "documents": [
+        "bill_of_lading",
+        "packing_list"
+      ],
+      "values": {
+        "bill_of_lading.net_weight": 1300,
+        "packing_list.net_weight": 1300
+      },
+      "status": "MATCH",
+      "explanation": "Bill of lading 1,300.0 KG; packing list 1,300.0 KG.",
+      "evidence": {
+        "bill_of_lading.net_weight": {
+          "source_text": "Net Weight: 1,300.0 KG",
+          "confidence": 0.96,
+          "document_id": "3"
+        },
+        "packing_list.net_weight": {
+          "source_text": "Net Weight: 1,300.0 KG",
+          "confidence": 0.958,
+          "document_id": "4"
+        }
+      }
+    }
+  ],
+  "disclaimer": "Simplified consistency checks for a portfolio project; not UCP 600 compliance."
+}

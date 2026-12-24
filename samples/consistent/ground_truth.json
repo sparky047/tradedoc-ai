@@ -1,0 +1,57 @@
+{
+  "transaction_id": "TXN-0501",
+  "documents": {
+    "commercial_invoice": {
+      "invoice_number": "INV-21884",
+      "exporter": "Deccan Pumps Private Limited",
+      "importer": "Harbor Gate Industries Inc",
+      "invoice_date": "2026-09-05",
+      "goods_description": "Turmeric Powder Lot TP-5",
+      "quantity": 2800,
+      "unit": "KG",
+      "unit_price": 2.97,
+      "total_amount": 8316.0,
+      "currency": "INR",
+      "country_of_origin": "India"
+    },
+    "letter_of_credit": {
+      "lc_number": "LC-724360",
+      "applicant": "Harbor Gate Industries Inc",
+      "beneficiary": "Deccan Pumps Private Limited",
+      "lc_amount": 8316.0,
+      "currency": "INR",
+      "goods_description": "Turmeric Powder Lot TP-5",
+      "permitted_quantity": 2800,
+      "unit": "KG",
+      "latest_shipment_date": "2026-09-17",
+      "expiry_date": "2026-10-08",
+      "tolerance_percent": 5
+    },
+    "bill_of_lading": {
+      "bl_number": "BL-515403",
+      "shipper": "Deccan Pumps Private Limited",
+      "consignee": "Harbor Gate Industries Inc",
+      "notify_party": "Harbor Gate Industries Inc",
+      "vessel_name": "MV Coral Trader",
+      "port_of_loading": "Chennai",
+      "port_of_discharge": "Felixstowe",
+      "goods_description": "Turmeric Powder Lot TP-5",
+      "gross_weight": 1404.4,
+      "net_weight": 1300.0,
+      "on_board_date": "2026-09-10"
+    },
+    "packing_list": {
+      "packing_list_number": "PL-14673",
+      "exporter": "Deccan Pumps Private Limited",
+      "importer": "Harbor Gate Industries Inc",
+      "goods_description": "Turmeric Powder Lot TP-5",
+      "package_count": 58,
+      "quantity": 2800,
+      "unit": "KG",
+      "gross_weight": 1404.4,
+      "net_weight": 1300.0,
+      "dimensions": null
+    }
+  },
+  "discrepancies": []
+}

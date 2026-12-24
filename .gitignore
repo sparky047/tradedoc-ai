@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+data/
+storage/
+models/*.pt
+models/pretrained/
+*.db
+!models/classifier.pt
+logs/

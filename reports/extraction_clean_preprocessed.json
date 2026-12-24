@@ -1,0 +1,12 @@
+{
+  "test_seen": {
+    "precision": 0.9932,
+    "recall": 0.9932,
+    "f1": 0.9932
+  },
+  "test_unseen": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}
