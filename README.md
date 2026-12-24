@@ -17,6 +17,20 @@ Streamlit -> FastAPI -> services -> ResNet18 (classify)  -> Tesseract (OCR) -> r
 ```
 Details: `docs/ARCHITECTURE.md`. Results: `docs/EVALUATION.md`.
 
+## Application Screenshots
+
+### 1. Dashboard
+![TradeDoc AI Dashboard](docs/Screenshots/dashboard.png)
+
+### 2. Document Upload
+![Document Upload](docs/Screenshots/document-upload.png)
+
+### 3. Document Extraction Results
+![Document Extraction Results](docs/Screenshots/extraction-results.png)
+
+### 4. Cross-Document Verification Report
+![Verification Report](docs/Screenshots/verification-report.png)
+
 ## Stack
 Python 3.14.2 (tested), PyTorch 2.16.0 (CPU), Torchvision 0.29.2,
 OpenCV, Tesseract OCR 5.3.4, PyMuPDF, ReportLab, FastAPI, SQLAlchemy,
